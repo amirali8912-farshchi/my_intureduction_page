@@ -12,16 +12,44 @@
 </head>
 
 <body>
+    <div class="overlay"></div>
+    <div class="panel liquid-glass-card">
+        <div class="row">
+            <h3 class="liquid-glass-card">روش های نصب وآموزش نصب</h3>
+            <button id="close" class="liquid-glass-card learn"><i class="bi bi-x"></i></button>
+        </div>
+        <div class="row liquid-glass-card"><a href="https://github.com/amirali8912-farshchi/mendeleevapp/releases/download/v1.0.0-build.9/Mendeleev-Windows-x64.zip" class="panel-buttons liquid-glass-card">
+                <p>نسخه ویندوز(exe)</p>
+            </a><button class="learn  liquid-glass-card "><i class="bi bi-play"></i></button></div>
+        <div class="row liquid-glass-card"><a href="https://github.com/amirali8912-farshchi/mendeleevapp/releases/download/v1.0.0-build.9/app-release.apk" class="panel-buttons liquid-glass-card">
+                <p>نسخه اندروید(APk)</p>
+            </a><button class="learn liquid-glass-card"><i class="bi bi-play"></i></button></div>
+        <div class="row liquid-glass-card"><a href="https://amirali8912-farshchi.github.io/mendeleevapp/" class="panel-buttons liquid-glass-card">
+                <p>نسخه وب(pwa)</p>
+            </a><button class="learn liquid-glass-card"><i class="bi bi-play"></i></button></div>
+        <div class="row liquid-glass-card"><a href="https://github.com/amirali8912-farshchi/mendeleevapp/releases/download/v1.0.0-build.9/Mendeleev-linux-amd64.deb" class="panel-buttons liquid-glass-card">
+                <p>نسخه لینوکس(Deb)</p>
+            </a><button class="learn liquid-glass-card"><i class="bi bi-play"></i></button></div>
+        <div class="row liquid-glass-card"><a href="https://github.com/amirali8912-farshchi/mendeleevapp/releases/download/v1.0.0-build.9/Mendeleev-iOS-unsigned.ipa" class="panel-buttons liquid-glass-card full">
+                <p>نسخه آی اواس(ipa)</p>
+            </a></div>
+        <div class="row liquid-glass-card"><a href="https://github.com/amirali8912-farshchi/mendeleevapp/releases/download/v1.0.0-build.9/Mendeleev-macOS.dmg" class="panel-buttons liquid-glass-card full">
+                <p>نسخه مک اواس(dmg)</p>
+            </a></div>
+        <div class="row liquid-glass-card"><a href="https://github.com/amirali8912-farshchi/mendeleevapp" class="panel-buttons liquid-glass-card full">
+                <p>صفحه گیت هاب</p>
+            </a></div>
+    </div>
     <div class="stars"></div>
     <nav class="liquid-glass-card now-bar">
         <button class="liquid-glass-card now-buttons" onclick=" nowbottons('hero',this)">خانه</button>
-        <button class="now-buttons" onclick=" nowbottons('aboutme',this)">درباره ی من</button>
-        <button class="now-buttons" onclick=" nowbottons('summeryofme',this)">خلاصه من</button>
-        <button class="now-buttons" onclick=" nowbottons('projects',this)">پروژه های من</button>
-        <button class="now-buttons" onclick=" nowbottons('licences',this)">گواهینامه و مدرک هایم</button>
-        <button class="now-buttons" onclick=" nowbottons('whatmenow',this)">آموخته های من</button>
-        <button class="now-buttons" onclick=" nowbottons('thetimeline',this)">خط زمانی</button>
-        <button class="now-buttons" onclick=" nowbottons('callme',this)">تماس با من</button>
+        <button class="now-buttons" onclick="nowbottons('aboutme',this)">درباره ی من</button>
+        <button class="now-buttons" onclick="nowbottons('summeryofme',this)">خلاصه من</button>
+        <button class="now-buttons" onclick="nowbottons('projects',this)">پروژه های من</button>
+        <button class="now-buttons" onclick="nowbottons('licences',this)">گواهینامه و مدرک هایم</button>
+        <button class="now-buttons" onclick="nowbottons('whatmenow',this)">آموخته های من</button>
+        <button class="now-buttons" onclick="nowbottons('thetimeline',this)">خط زمانی</button>
+        <button class="now-buttons" onclick="nowbottons('callme',this)">تماس با من</button>
     </nav>
     <section id="hero" class="liquid-glass-card shadow" style="--image: url('assest/pictures/picture.jpg')">
         <div class="description">
@@ -92,6 +120,25 @@
             <h3>پروژه های من</h3>
         </div>
         <div class="row">
+            <div class="shadow project" style="--image: url('assest/pictures/mendeleevapp.png')">
+                <div class="row">
+                    <h3>اپلیکیشن جدول مندلیف</h3>
+                    <button onclick="show()" class="icon">
+                        <i class="bi bi-arrow-left"></i>
+                    </button>
+                </div>
+
+                <p> نسخه پیشرفته و تغییر یافته وب سایت مندلیف که تبدیل به اپلیکیشن شده وبصورت آفلاین قابل استفاده است
+                </p>
+                <div class="badges">
+                    <div class="badgeprojects">
+                        <p>flutter</p>
+                    </div>
+                    <div class="badgeprojects">
+                        <p>Dart</p>
+                    </div>
+                </div>
+            </div>
             <div class="shadow project" style="--image: url('assest/pictures/goldoonban.png')">
                 <div class="row">
                     <h3>گلدون بان</h3>

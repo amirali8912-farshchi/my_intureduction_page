@@ -52,3 +52,21 @@ const observer = new IntersectionObserver((entries) => {
 sections.forEach(section => {
     observer.observe(section);
 });
+
+function close() {
+    document.getElementsByClassName('overlay')[0].className += " hidden"
+    // document.getElementsByClassName('overlay')[0].className =document.getElementsByClassName('overlay')[0].className.replace("showable"," ")console.log(document.getElementsByClassName('overlay')[0].className);document.getElementsByClassName('panel')[0].className =document.getElementsByClassName('panel')[0].className.replace("showable"," ")console.log(document.getElementsByClassName('panel')[0].className);
+    // element=element.parentElement.parentElement
+    document.getElementsByClassName('panel')[0].className += " hidden"
+    
+}
+document.getElementById('close').addEventListener("click",()=>{document.getElementsByClassName('overlay')[0].className =document.getElementsByClassName('overlay')[0].className.replace("showable"," ");console.log(document.getElementsByClassName('overlay')[0].className);document.getElementsByClassName('panel')[0].className =document.getElementsByClassName('panel')[0].className.replace("showable"," ");console.log(document.getElementsByClassName('panel')[0].className);});
+function show() {
+    document.getElementsByClassName('overlay')[0].className =document.getElementsByClassName('overlay')[0].className.replace("hidden"," ")
+    document.getElementsByClassName('overlay')[0].className += " showable"
+    console.log(document.getElementsByClassName('overlay')[0].className);
+    
+    document.getElementsByClassName('panel')[0].className =document.getElementsByClassName('panel')[0].className.replace("hidden"," ")
+    document.getElementsByClassName('panel')[0].className += " showable"
+    console.log(document.getElementsByClassName('panel')[0].className);
+}
